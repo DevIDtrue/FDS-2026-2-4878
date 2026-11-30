@@ -1,0 +1,24 @@
+[project]
+name = "fds-2026-2-4878"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "Mathías Nuñez", email = "daviiinzquis2020@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.1",
+    "scikit-learn>=1.9.1",
+    "seaborn>=0.13.2",
+]
+
+[project.scripts]
+fds-2026-2-4878 = "fds_2026_2_4878:main"
+
+[build-system]
+requires = ["uv_build>=0.12.10,<0.13.0"]
+build-backend = "uv_build"
